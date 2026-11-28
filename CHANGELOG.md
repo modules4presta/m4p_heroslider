@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.2.1] - 2026-11-27
+
+### Changed
+- The slide media box clips its photo and video, so a video starting over the first photo never becomes a larger
+  Largest Contentful Paint than the photo itself.
+
 ## [1.2.0] - 2026-11-26
 
 ### Added
