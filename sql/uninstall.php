@@ -1,4 +1,5 @@
 <?php
+
 /**
  * m4p_heroslider
  *
@@ -6,6 +7,7 @@
  * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
  * @license   https://opensource.org/licenses/MIT MIT License
  */
+
 if (!defined('_PS_VERSION_')) {
     exit;
 }
