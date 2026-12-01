@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.2.2] - 2026-11-30
+
+### Changed
+- The slider script starts after the page load, when the browser is idle; the first slide comes active from the
+  template, and a touch on the slider before that starts the script at once.
+
 ## [1.2.1] - 2026-11-27
 
 ### Changed

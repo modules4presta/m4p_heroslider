@@ -32,7 +32,7 @@ its own templates, a base stylesheet and a script; colours and fonts come from t
 - **Shop view per slide** – both views, the company view (B2B) or the consumer view (B2C) from m4p_core, together with the audience; without m4p_core every slide shows in both views
 - **Timing** – a video slide moves on when its video ends or after an optional limit in seconds; a photo slide after the photo slide time (7 s by default); the progress bar of the current slide fills as it plays
 - **First frame, automatically** – when a video is chosen in the back office, the browser captures its first frame and stores it as the slide photo, shown until the video plays; a photo chosen by hand replaces it, and no server tools are needed
-- **Light on the page** – a video loads only when its slide comes up and the next one is preloaded; videos and the photos of later slides wait 1.5 s after the page load
+- **Light on the page** – a video loads only when its slide comes up and the next one is preloaded; the slider script starts after the page load, when the browser is idle, and videos and the photos of later slides wait 1.5 s after the page load
 - **Preloaded first photo** – the photo of the first slide is preloaded right after the page title (`displayAfterTitleTag`), in phone and desktop widths
 - **Images in the shop's formats** – photos are stored in two widths and in every format set in `PS_IMAGE_FORMAT`, under `img/m4p_heroslider/`; file types are checked by content
 - **Accessible** – carousel and slide roles, labelled controls and a pause button, also for a single video slide (WCAG 2.2.2)
