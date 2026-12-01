@@ -1,4 +1,5 @@
 <?php
+
 /**
  * m4p_heroslider
  *
@@ -6,6 +7,7 @@
  * @copyright 2026 Nice Code sp. z o.o. (Modules4Presta)
  * @license   https://opensource.org/licenses/MIT MIT License
  */
+
 declare(strict_types=1);
 
 if (!defined('_PS_VERSION_')) {
@@ -120,8 +122,10 @@ class M4pHeroSlide extends ObjectModel
     public function move(int $direction): bool
     {
         $ids = array_map(
-            static function (array $row): int { return (int) $row['id_m4p_heroslider_slide']; },
-            self::getSlides((int) $this->id_shop, (int) Configuration::get('PS_LANG_DEFAULT'), false)
+            static function (array $row): int {
+                return (int) $row['id_m4p_heroslider_slide'];
+            },
+            self::getSlides((int) $this->id_shop, (int) Configuration::get('PS_LANG_DEFAULT'), false),
         );
         $index = array_search((int) $this->id, $ids, true);
         $target = $index === false ? false : $index + $direction;
