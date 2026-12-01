@@ -10,7 +10,8 @@
  * after data-photo-ms. The progress bar of the current slide fills as it plays. Motion stops while the
  * slider is off-screen, on a hidden tab, after the pause button and with reduced motion. A video loads
  * only when its slide comes up (the next one is preloaded) and nothing but the first photo loads before
- * the page has settled; the first frame of a video waits underneath as a photo.
+ * the page has settled; the first frame of a video waits underneath as a photo. The script starts after the
+ * page load, when the browser is idle.
  */
 (function () {
   'use strict';
@@ -136,9 +137,33 @@
     }
   }
 
+  var started = false;
+
   function start() {
+    if (started) { return; }
+    started = true;
+    document.removeEventListener('pointerdown', onPointer, true);
     Array.prototype.forEach.call(document.querySelectorAll('[data-m4p-hero]'), init);
   }
 
-  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', start); } else { start(); }
+  function onPointer(event) {
+    if (event.target.closest && event.target.closest('[data-m4p-hero]')) { start(); }
+  }
+
+  // The first slide is rendered active by the template, so the script waits for the page load and an idle moment;
+  // a touch on the slider before that starts it at once.
+  function startWhenIdle() {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(start, { timeout: 2000 });
+    } else {
+      window.setTimeout(start, 200);
+    }
+  }
+
+  document.addEventListener('pointerdown', onPointer, true);
+  if (document.readyState === 'complete') {
+    startWhenIdle();
+  } else {
+    window.addEventListener('load', startWhenIdle, { once: true });
+  }
 })();
