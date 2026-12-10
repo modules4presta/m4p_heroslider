@@ -16,6 +16,7 @@ if (!defined('_PS_VERSION_')) {
 
 require_once __DIR__ . '/classes/M4pHeroMedia.php';
 require_once __DIR__ . '/classes/M4pHeroSlide.php';
+require_once __DIR__ . '/classes/M4pHeroSeed.php';
 
 class M4p_heroslider extends Module
 {
@@ -29,7 +30,7 @@ class M4p_heroslider extends Module
     {
         $this->name = 'm4p_heroslider';
         $this->tab = 'front_office_features';
-        $this->version = '1.2.2';
+        $this->version = '1.3.0';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -48,10 +49,19 @@ class M4p_heroslider extends Module
 
     public function install(): bool
     {
-        return parent::install()
-            && $this->runSql('install')
-            && $this->registerHook(['displayHome', 'displayAfterTitleTag', 'actionFrontControllerSetMedia', 'displayBackOfficeHeader'])
-            && Configuration::updateValue(self::CONFIG_PHOTO_SECONDS, self::DEFAULT_PHOTO_SECONDS);
+        if (
+            !parent::install()
+            || !$this->runSql('install')
+            || !$this->registerHook(['displayHome', 'displayAfterTitleTag', 'actionFrontControllerSetMedia', 'displayBackOfficeHeader'])
+            || !Configuration::updateValue(self::CONFIG_PHOTO_SECONDS, self::DEFAULT_PHOTO_SECONDS)
+        ) {
+            return false;
+        }
+        foreach (Shop::getShops(false, null, true) as $idShop) {
+            M4pHeroSeed::run((int) $idShop);
+        }
+
+        return true;
     }
 
     public function uninstall(): bool
