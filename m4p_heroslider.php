@@ -308,6 +308,11 @@ class M4p_heroslider extends Module
                 ],
             ];
         };
+        $pathHint = $this->trans(
+            'A full address or a path from the shop address, e.g. /new-products.',
+            [],
+            'Modules.M4pheroslider.Admin',
+        );
         $inputs = [
             $switch('active', $this->trans('Shown', [], 'Modules.M4pheroslider.Admin')),
             [
@@ -328,9 +333,9 @@ class M4p_heroslider extends Module
             $text('title', $this->trans('Title', [], 'Modules.M4pheroslider.Admin')),
             ['type' => 'textarea', 'name' => 'text', 'label' => $this->trans('Text', [], 'Modules.M4pheroslider.Admin'), 'lang' => true, 'rows' => 3],
             $text('cta_text', $this->trans('Main button text', [], 'Modules.M4pheroslider.Admin')),
-            $text('cta_url', $this->trans('Main button address', [], 'Modules.M4pheroslider.Admin')),
+            $text('cta_url', $this->trans('Main button address', [], 'Modules.M4pheroslider.Admin'), $pathHint),
             $text('cta2_text', $this->trans('Second button text', [], 'Modules.M4pheroslider.Admin'), $this->trans('Optional, an outlined button next to the main one.', [], 'Modules.M4pheroslider.Admin')),
-            $text('cta2_url', $this->trans('Second button address', [], 'Modules.M4pheroslider.Admin')),
+            $text('cta2_url', $this->trans('Second button address', [], 'Modules.M4pheroslider.Admin'), $pathHint),
             [
                 'type' => 'file', 'name' => 'video', 'label' => $this->trans('Video', [], 'Modules.M4pheroslider.Admin'),
                 'desc' => $this->trans('MP4 or WebM up to %size% MB, landscape 16:9, without sound; a few seconds is enough. The first frame becomes the photo shown until the video loads.', ['%size%' => (int) ($this->uploadLimit() / 1048576)], 'Modules.M4pheroslider.Admin')
@@ -462,9 +467,9 @@ class M4p_heroslider extends Module
                 'title' => (string) $row['title'],
                 'text' => (string) $row['text'],
                 'cta_text' => (string) $row['cta_text'],
-                'cta_url' => (string) $row['cta_url'],
+                'cta_url' => $this->href((string) $row['cta_url']),
                 'cta2_text' => (string) $row['cta2_text'],
-                'cta2_url' => (string) $row['cta2_url'],
+                'cta2_url' => $this->href((string) $row['cta2_url']),
                 'image' => M4pHeroMedia::imageSources((string) $row['image']),
                 'video' => (string) $row['video'] !== '' ? M4pHeroMedia::url((string) $row['video']) : '',
                 'max_seconds' => (int) $row['max_seconds'],
@@ -504,5 +509,19 @@ class M4p_heroslider extends Module
         }
 
         return M4pCoreShopMode::current($this->context) === M4pCoreShopMode::B2C ? M4pHeroSlide::VIEW_B2C : M4pHeroSlide::VIEW_B2B;
+    }
+
+    /**
+     * A path from the shop root ("/new-products") gets the current address of the shop, so it survives a move to
+     * another domain or folder; a full address is used as entered.
+     */
+    private function href(string $url): string
+    {
+        $url = trim($url);
+        if ($url === '' || $url[0] !== '/' || substr($url, 0, 2) === '//') {
+            return $url;
+        }
+
+        return rtrim($this->context->shop->getBaseURL(true), '/') . $url;
     }
 }

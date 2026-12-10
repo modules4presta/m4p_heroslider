@@ -10,6 +10,8 @@ All notable changes to this project are documented here. The format follows
 
 - A fresh install adds two starting slides with photos shipped with the module, linking to the new products and to
   the first top-level category; a shop that already has slides keeps them.
+- A button address can be a path from the shop address, e.g. `/new-products`; the slider adds the current address
+  of the shop, so the button keeps working after a move to another domain. The starting slides use such paths.
 
 ## [1.2.2] - 2026-11-30
 

@@ -95,7 +95,7 @@ class M4pHeroSeed
             foreach ($texts as $field => $value) {
                 $slide->{$field}[$idLang] = $value;
             }
-            $slide->cta_url[$idLang] = self::url($definition['link'], $idShop, $idLang);
+            $slide->cta_url[$idLang] = self::path(self::url($definition['link'], $idShop, $idLang), $idShop);
         }
 
         if ($slide->add()) {
@@ -123,5 +123,22 @@ class M4pHeroSeed
         );
 
         return $idCategory > 0 ? $link->getCategoryLink($idCategory, null, $idLang) : $link->getPageLink('index', true, $idLang);
+    }
+
+    /**
+     * The address from the shop root without the domain, e.g. "/en/new-products"; the module adds the shop
+     * address when it shows the button.
+     */
+    private static function path(string $url, int $idShop): string
+    {
+        $parts = parse_url($url);
+        $path = (string) ($parts['path'] ?? '/');
+        $shop = new Shop($idShop);
+        $root = rtrim($shop->physical_uri . $shop->virtual_uri, '/');
+        if ($root !== '' && strpos($path, $root . '/') === 0) {
+            $path = substr($path, strlen($root));
+        }
+
+        return $path . (isset($parts['query']) ? '?' . $parts['query'] : '');
     }
 }
