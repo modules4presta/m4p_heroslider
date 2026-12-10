@@ -86,6 +86,10 @@
         <source>Main button address</source>
         <target>Adres głównego przycisku</target>
       </trans-unit>
+      <trans-unit id="432f6e48cbd24a49f2a77b3b8db88716">
+        <source>A full address or a path from the shop address, e.g. /new-products.</source>
+        <target>Pełny adres albo ścieżka od adresu sklepu, np. /nowe-produkty.</target>
+      </trans-unit>
       <trans-unit id="a6bf5420ea01956ead7e6ae26ae5f5c0">
         <source>Second button text</source>
         <target>Tekst drugiego przycisku</target>
