@@ -230,6 +230,310 @@
         <source>Both views</source>
         <target state="final">Both views</target>
       </trans-unit>
+      <trans-unit id="06df33001c1d7187fdd81ea1f5b277aa">
+        <source>Actions</source>
+        <target>Actions</target>
+      </trans-unit>
+      <trans-unit id="ef1e6887c579ba81dcedc3f4e3793cd2">
+        <source>Audience</source>
+        <target>Audience</target>
+      </trans-unit>
+      <trans-unit id="1f07afd3bc8c1e38425daf4959fffdf1">
+        <source>Behaviour</source>
+        <target>Behaviour</target>
+      </trans-unit>
+      <trans-unit id="ea4788705e6873b424c65e91c2846b19">
+        <source>Cancel</source>
+        <target>Cancel</target>
+      </trans-unit>
+      <trans-unit id="f4ec5f57bd4d31b803312d873be40da9">
+        <source>Change</source>
+        <target>Change</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Changed fields: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Changes</target>
+      </trans-unit>
+      <trans-unit id="ffdf5b3c0cdbe5876e1b7f27d38b48d6">
+        <source>Changes are saved with the button at the bottom of the page.</source>
+        <target>Changes are saved with the button at the bottom of the page.</target>
+      </trans-unit>
+      <trans-unit id="92fbf0e5d97b8afd7e73126b52bdc4bb">
+        <source>Choose a file</source>
+        <target>Choose a file</target>
+      </trans-unit>
+      <trans-unit id="d3d2e617335f08df83599665eef8a418">
+        <source>Close</source>
+        <target>Close</target>
+      </trans-unit>
+      <trans-unit id="f15c1cae7882448b3fb0404682e17e61">
+        <source>Content</source>
+        <target>Content</target>
+      </trans-unit>
+      <trans-unit id="ec58bda32b801744b7e7b7b86a5122c1">
+        <source>Current photo</source>
+        <target>Current photo</target>
+      </trans-unit>
+      <trans-unit id="4d4393392300698e0db7495032e10e3e">
+        <source>Current video</source>
+        <target>Current video</target>
+      </trans-unit>
+      <trans-unit id="2e85f3f935459044bcb25497ed63a18b">
+        <source>Delete the slide</source>
+        <target>Delete the slide</target>
+      </trans-unit>
+      <trans-unit id="7b9c1894a5499a5c80bd0c05dcd16ef6">
+        <source>Delete the slide "%title%"? Its photo and video are deleted too.</source>
+        <target>Delete the slide "%title%"? Its photo and video are deleted too.</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Disabled</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Discard changes</target>
+      </trans-unit>
+      <trans-unit id="45f4b1172477463a43006ad4b0e0f5c4">
+        <source>Display time</source>
+        <target>Display time</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Documentation</target>
+      </trans-unit>
+      <trans-unit id="f92965e2c8a7afb3c1b9a5c09a263636">
+        <source>Done</source>
+        <target>Done</target>
+      </trans-unit>
+      <trans-unit id="2aa9ce32d6be46f7b0ff39da424d051c">
+        <source>Drag the handle or use the arrow keys on it to change the order. The switch hides a slide at once.</source>
+        <target>Drag the handle or use the arrow keys on it to change the order. The switch hides a slide at once.</target>
+      </trans-unit>
+      <trans-unit id="6cc2a9c7b47a3e3c3aac98d2a956aefe">
+        <source>Edit slide %number%</source>
+        <target>Edit slide %number%</target>
+      </trans-unit>
+      <trans-unit id="4de6a8d12f68caaee500500c16cf54b6">
+        <source>Edit: %title%</source>
+        <target>Edit: %title%</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Empty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Empty languages: %count%</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Enabled</target>
+      </trans-unit>
+      <trans-unit id="662530ba6159b2dcba1f4f38484b64c8">
+        <source>Enter the button address as a full address or a path, e.g. /new-products.</source>
+        <target>Enter the button address as a full address or a path, e.g. /new-products.</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Field language</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Filled in</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>Fine</target>
+      </trans-unit>
+      <trans-unit id="7dd0d9f37d74cead8c829ebaa3c98bba">
+        <source>For some customers only</source>
+        <target>For some customers only</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Help</target>
+      </trans-unit>
+      <trans-unit id="a5a4c28cf4b9a3cc169c3677a53a85cd">
+        <source>How long a photo slide lasts.</source>
+        <target>How long a photo slide lasts.</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Information</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Module state</target>
+      </trans-unit>
+      <trans-unit id="b3309f00b068275eace28571bf71753e">
+        <source>More actions: %title%</source>
+        <target>More actions: %title%</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="160b8f6c778247b88e95f66ecc32985a">
+        <source>No photo</source>
+        <target>No photo</target>
+      </trans-unit>
+      <trans-unit id="9451456194f4b030f3bd1619ca999261">
+        <source>No slides yet</source>
+        <target>No slides yet</target>
+      </trans-unit>
+      <trans-unit id="6fdd55fe81e98fbc9896dd1558db957e">
+        <source>No video</source>
+        <target>No video</target>
+      </trans-unit>
+      <trans-unit id="b8eb7e128d798c8b33dbb4a7821dbf87">
+        <source>Not saved. Reload the page and try again.</source>
+        <target>Not saved. Reload the page and try again.</target>
+      </trans-unit>
+      <trans-unit id="a240fa27925a635b08dc28c9e4f9216d">
+        <source>Order</source>
+        <target>Order</target>
+      </trans-unit>
+      <trans-unit id="dc4c933b27e72fbb2b7c23a8c55288f7">
+        <source>Order of slide %number%: move with the up and down arrow keys</source>
+        <target>Order of slide %number%: move with the up and down arrow keys</target>
+      </trans-unit>
+      <trans-unit id="b75834298ab8e94c41f606fc3d3bed52">
+        <source>Order saved.</source>
+        <target>Order saved.</target>
+      </trans-unit>
+      <trans-unit id="808b5069e39b590f25a4fe069cc80224">
+        <source>Photo slide time: a number of seconds between 3 and 30. Nothing was saved.</source>
+        <target>Photo slide time: a number of seconds between 3 and 30. Nothing was saved.</target>
+      </trans-unit>
+      <trans-unit id="de3c731be5633838089a07179d301d7b">
+        <source>Play</source>
+        <target>Play</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Save changes</target>
+      </trans-unit>
+      <trans-unit id="2bcf4d0012d8fec18f5b97a1f307c958">
+        <source>Saved.</source>
+        <target>Saved.</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Saving…</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Select all</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Selected %checked% of %total%</target>
+      </trans-unit>
+      <trans-unit id="6160a53ece50ce6d4f5ef4452549835e">
+        <source>Slide</source>
+        <target>Slide</target>
+      </trans-unit>
+      <trans-unit id="a4e80b7a6f43793ec5bbc93ab7aea0f9">
+        <source>Slide deleted.</source>
+        <target>Slide deleted.</target>
+      </trans-unit>
+      <trans-unit id="b141dee9e51cc58274c7425977974379">
+        <source>Slide list</source>
+        <target>Slide list</target>
+      </trans-unit>
+      <trans-unit id="73fb171123dd76142b213873fef537c9">
+        <source>Slides with a photo or a video and buttons at the top of the home page.</source>
+        <target>Slides with a photo or a video and buttons at the top of the home page.</target>
+      </trans-unit>
+      <trans-unit id="a5b66ce131e0d1adb90d0c3b577e93c8">
+        <source>Slides with a video</source>
+        <target>Slides with a video</target>
+      </trans-unit>
+      <trans-unit id="62a7666911a80311442c5a088a69fb0c">
+        <source>Some slides have errors, so nothing was saved. The slide with the error is open.</source>
+        <target>Some slides have errors, so nothing was saved. The slide with the error is open.</target>
+      </trans-unit>
+      <trans-unit id="0059e34d13362f10c8d042c8708f430c">
+        <source>The first frame of the video is shown</source>
+        <target>The first frame of the video is shown</target>
+      </trans-unit>
+      <trans-unit id="403aa4f5759870b1d21929880ec15077">
+        <source>The list of slides has changed. Reload the page and set the order again.</source>
+        <target>The list of slides has changed. Reload the page and set the order again.</target>
+      </trans-unit>
+      <trans-unit id="03b3fb6c8c992045ef4cbd1ee5759844">
+        <source>The slide is hidden.</source>
+        <target>The slide is hidden.</target>
+      </trans-unit>
+      <trans-unit id="6bc299acf2f0fc90ebe6027621b9500f">
+        <source>The slide is visible.</source>
+        <target>The slide is visible.</target>
+      </trans-unit>
+      <trans-unit id="e86a2d822944c3c5c34b6baa249cce25">
+        <source>The slider is not shown</source>
+        <target>The slider is not shown</target>
+      </trans-unit>
+      <trans-unit id="13867b11615a5b8c6c8add723eb5d19f">
+        <source>The slides belong to the shop selected above.</source>
+        <target>The slides belong to the shop selected above.</target>
+      </trans-unit>
+      <trans-unit id="a35f79e85341f0ae48f4bb85a92d2f1e">
+        <source>This slide no longer exists. Reload the page.</source>
+        <target>This slide no longer exists. Reload the page.</target>
+      </trans-unit>
+      <trans-unit id="aec6cbe2b392e5aefd3b3270673688fa">
+        <source>Turn on at least one slide</source>
+        <target>Turn on at least one slide</target>
+      </trans-unit>
+      <trans-unit id="c227ad77f168e7fd3e21583b324eddf4">
+        <source>Unsaved changes</source>
+        <target>Unsaved changes</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Up to date</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Updates: not checked</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target>Version %version% available</target>
+      </trans-unit>
+      <trans-unit id="ec24d78ce33048dc73a2b6b1a0690192">
+        <source>Visible</source>
+        <target>Visible</target>
+      </trans-unit>
+      <trans-unit id="6ecf1b423d446378a0bec7f9ad433f9b">
+        <source>Visible slides</source>
+        <target>Visible slides</target>
+      </trans-unit>
+      <trans-unit id="2577f219bf37b0eff029334bcc0fffb7">
+        <source>Visible: %title%</source>
+        <target>Visible: %title%</target>
+      </trans-unit>
+      <trans-unit id="41073c1fefc272f57f951aed60f4357d">
+        <source>Without slides the home page shows no slider. Add the first slide with a photo or a video.</source>
+        <target>Without slides the home page shows no slider. Add the first slide with a photo or a video.</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Yes</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>of %total%</target>
+      </trans-unit>
+      <trans-unit id="7ab71785a9154244de209bc7f7e671a5">
+        <source>saved with the changes</source>
+        <target>saved with the changes</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

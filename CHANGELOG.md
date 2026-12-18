@@ -4,6 +4,16 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [semantic versioning](https://semver.org/).
 
+## [1.4.0] - 2026-12-14
+
+### Changed
+
+- New settings page: module header with state tiles, Content and Behaviour tabs, a slide list with photos, a window
+  for editing a slide and a save bar that counts changed fields.
+- Slides are reordered by dragging a handle or with the arrow keys on it; showing, hiding and deleting a slide
+  apply at once.
+- The slide window shows the first frame of the current video.
+
 ## [1.3.0] - 2026-12-10
 
 ### Added

@@ -34,43 +34,36 @@
     });
   }
 
-  function attachPoster(form, blob) {
-    var input = form.querySelector('input[name="poster"]');
+  function attachPoster(field, blob) {
+    var name = field.getAttribute('data-m4p-hero-poster');
+    var input = field.form.querySelector('input[name="' + name + '"]');
     if (!input) {
       input = document.createElement('input');
       input.type = 'file';
-      input.name = 'poster';
+      input.name = name;
       input.hidden = true;
-      form.appendChild(input);
+      field.form.appendChild(input);
     }
     var transfer = new DataTransfer();
     transfer.items.add(new File([blob], 'poster.jpg', { type: 'image/jpeg' }));
     input.files = transfer.files;
   }
 
-  function showPreview(field, blob) {
-    var preview = field.parentNode.querySelector('.m4p-hero-admin__frame');
-    if (!preview) {
-      preview = document.createElement('img');
-      preview.className = 'm4p-hero-admin__preview m4p-hero-admin__frame';
-      preview.alt = '';
-      field.parentNode.appendChild(preview);
-    }
-    preview.src = URL.createObjectURL(blob);
+  function showFrame(field, blob) {
+    var thumb = field.closest('.m4p-upload').querySelector('.m4p-upload__thumb');
+    var img = document.createElement('img');
+    img.alt = '';
+    img.src = URL.createObjectURL(blob);
+    thumb.innerHTML = '';
+    thumb.appendChild(img);
   }
 
   document.addEventListener('change', function (event) {
     var field = event.target;
-    if (field.name !== 'video' || !field.files || !field.files[0]) { return; }
-    var form = field.form;
+    if (!field.matches || !field.matches('input[data-m4p-hero-poster]') || !field.files || !field.files[0]) { return; }
     captureFirstFrame(field.files[0]).then(function (blob) {
-      attachPoster(form, blob);
-      showPreview(field, blob);
+      attachPoster(field, blob);
+      showFrame(field, blob);
     }).catch(function () { /* the browser cannot decode this file; the server keeps any photo given */ });
-  });
-
-  document.addEventListener('click', function (event) {
-    var link = event.target.closest('[data-m4p-hero-confirm]');
-    if (link && !window.confirm(link.getAttribute('data-m4p-hero-confirm'))) { event.preventDefault(); }
   });
 })();
