@@ -70,10 +70,10 @@ is rejected. Keep hero videos short and compressed.
 
 | Setting | Description |
 |---|---|
-| **Slides** | Add, edit, show or hide, reorder and delete slides. |
-| **Photo slide time** | Seconds a photo slide stays, 3–30. 7 s by default. |
+| **Slides** | The list on the Content tab: drag a slide by its handle (or use the arrow keys on it) to reorder, the switch hides or shows it at once, **Edit** opens the slide in a window, the menu next to it deletes it. Slide changes are saved with **Save changes** at the bottom of the page. |
+| **Photo slide time** | Behaviour tab: seconds a photo slide stays, 3–30. 7 s by default. |
 
-Each slide has: shown, shown to (everyone, visitors not logged in or logged-in customers), shop view (both, B2B or B2C), label
+Each slide has: shown to (everyone, visitors not logged in or logged-in customers), shop view (both, B2B or B2C), label
 above the title, title (required), text, main and second button (text and address), video (MP4 or
 WebM, landscape 16:9, without sound), photo (JPG, PNG or WEBP, landscape 16:9 or wider, subject on
 the right) and the longest video time.

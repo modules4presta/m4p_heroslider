@@ -24,7 +24,7 @@
       </trans-unit>
       <trans-unit id="5054f2cc77e73e4d4ec90277f5e4a9d4">
         <source>The video was not saved. Choose an MP4 or WebM file up to %size% MB.</source>
-        <target>Nie udało się zapisać filmu. Wybierz plik MP4 albo WebM do %size% MB.</target>
+        <target>Nie udało się zapisać wideo. Wybierz plik MP4 albo WebM do %size% MB.</target>
       </trans-unit>
       <trans-unit id="7b4b7758cbdf7c72fb0581a64dac31b0">
         <source>The photo was not saved. Choose a JPG, PNG or WEBP file up to 8 MB.</source>
@@ -32,7 +32,7 @@
       </trans-unit>
       <trans-unit id="ad4f80c0d6a4a6e826c29929a65e843b">
         <source>Add a photo or a video.</source>
-        <target>Dodaj zdjęcie albo film.</target>
+        <target>Dodaj zdjęcie albo wideo.</target>
       </trans-unit>
       <trans-unit id="3a0343b0e27ea10adbf746d8150b2ff2">
         <source>Fill in the title.</source>
@@ -52,7 +52,7 @@
       </trans-unit>
       <trans-unit id="0b6f8c9101e64a715d0555ec530a7059">
         <source>How long a photo slide stays before the next one. A video slide moves on when the video ends.</source>
-        <target>Jak długo zdjęcie zostaje, zanim pojawi się kolejny slajd. Slajd z filmem przechodzi dalej po końcu filmu.</target>
+        <target>Jak długo zdjęcie zostaje, zanim pojawi się kolejny slajd. Slajd z wideo przechodzi dalej, gdy wideo się skończy.</target>
       </trans-unit>
       <trans-unit id="c9cc8cce247e49bae79f15173ce97354">
         <source>Save</source>
@@ -104,19 +104,19 @@
       </trans-unit>
       <trans-unit id="34e2d1989a1dbf75cd631596133ee5ee">
         <source>Video</source>
-        <target>Film</target>
+        <target>Wideo</target>
       </trans-unit>
       <trans-unit id="af8cf361453a5eeb82477c3798147aa3">
         <source>MP4 or WebM up to %size% MB, landscape 16:9, without sound; a few seconds is enough. The first frame becomes the photo shown until the video loads.</source>
-        <target>MP4 albo WebM do %size% MB, poziomy 16:9, bez dźwięku; wystarczy kilka sekund. Pierwsza klatka zapisze się sama jako zdjęcie widoczne, zanim film się wczyta.</target>
+        <target>MP4 albo WebM do %size% MB, poziomy 16:9, bez dźwięku; wystarczy kilka sekund. Pierwsza klatka zapisze się sama jako zdjęcie widoczne, zanim wideo się wczyta.</target>
       </trans-unit>
       <trans-unit id="1b1b04e31b8f52e24811470c962b15bb">
         <source>Current video: %file%.</source>
-        <target>Obecny film: %file%.</target>
+        <target>Obecne wideo: %file%.</target>
       </trans-unit>
       <trans-unit id="9507c9177b58e5b888608239f7f2b82b">
         <source>Remove the video</source>
-        <target>Usuń film</target>
+        <target>Usuń wideo</target>
       </trans-unit>
       <trans-unit id="cb8b86a2fe11c75acfc723602b047c62">
         <source>The slide keeps its photo.</source>
@@ -128,15 +128,15 @@
       </trans-unit>
       <trans-unit id="53b9c0a13da4ee73117ed935ea81df5f">
         <source>JPG, PNG or WEBP up to 8 MB, landscape 16:9 or wider. Keep the subject on the right – the text sits on the left. With a video, a photo chosen here replaces the first frame.</source>
-        <target>JPG, PNG albo WEBP do 8 MB, poziome 16:9 lub szersze. Ważny obiekt po prawej stronie – tekst leży po lewej. Przy filmie zdjęcie wybrane tutaj zastąpi pierwszą klatkę.</target>
+        <target>JPG, PNG albo WEBP do 8 MB, poziome 16:9 lub szersze. Ważny obiekt po prawej stronie – tekst leży po lewej. Przy wideo zdjęcie wybrane tutaj zastąpi pierwszą klatkę.</target>
       </trans-unit>
       <trans-unit id="1af4e758e30822030de54a1b3051df53">
         <source>Longest video time</source>
-        <target>Najdłuższy czas filmu</target>
+        <target>Najdłuższy czas wideo</target>
       </trans-unit>
       <trans-unit id="22c888ef585336db8fdfdc02779e3cc6">
         <source>Empty: the slide moves on when the video ends. A number: after that many seconds at most.</source>
-        <target>Puste pole: slajd przechodzi dalej po końcu filmu. Liczba: najpóźniej po tylu sekundach.</target>
+        <target>Puste pole: slajd przechodzi dalej po zakończeniu wideo. Liczba: najpóźniej po tylu sekundach.</target>
       </trans-unit>
       <trans-unit id="bc094dc5e201161ed18a521dc04ca59b">
         <source>Edit slide</source>
@@ -229,6 +229,310 @@
       <trans-unit id="c53c5362210838f01a9c897ec34a42c0">
         <source>Both views</source>
         <target state="final">Oba widoki</target>
+      </trans-unit>
+      <trans-unit id="06df33001c1d7187fdd81ea1f5b277aa">
+        <source>Actions</source>
+        <target>Działania</target>
+      </trans-unit>
+      <trans-unit id="ef1e6887c579ba81dcedc3f4e3793cd2">
+        <source>Audience</source>
+        <target>Dla kogo</target>
+      </trans-unit>
+      <trans-unit id="1f07afd3bc8c1e38425daf4959fffdf1">
+        <source>Behaviour</source>
+        <target>Działanie</target>
+      </trans-unit>
+      <trans-unit id="ea4788705e6873b424c65e91c2846b19">
+        <source>Cancel</source>
+        <target>Anuluj</target>
+      </trans-unit>
+      <trans-unit id="f4ec5f57bd4d31b803312d873be40da9">
+        <source>Change</source>
+        <target>Zmień</target>
+      </trans-unit>
+      <trans-unit id="2e44a5afa5ff6afd4479bc765f034763">
+        <source>Changed fields: %count%</source>
+        <target>Zmienione pola: %count%</target>
+      </trans-unit>
+      <trans-unit id="c112bb3542e98308d12d5ecb10a67abc">
+        <source>Changes</source>
+        <target>Zmiany</target>
+      </trans-unit>
+      <trans-unit id="ffdf5b3c0cdbe5876e1b7f27d38b48d6">
+        <source>Changes are saved with the button at the bottom of the page.</source>
+        <target>Zmiany zapisuje przycisk na dole strony.</target>
+      </trans-unit>
+      <trans-unit id="92fbf0e5d97b8afd7e73126b52bdc4bb">
+        <source>Choose a file</source>
+        <target>Wybierz plik</target>
+      </trans-unit>
+      <trans-unit id="d3d2e617335f08df83599665eef8a418">
+        <source>Close</source>
+        <target>Zamknij</target>
+      </trans-unit>
+      <trans-unit id="f15c1cae7882448b3fb0404682e17e61">
+        <source>Content</source>
+        <target>Treść</target>
+      </trans-unit>
+      <trans-unit id="ec58bda32b801744b7e7b7b86a5122c1">
+        <source>Current photo</source>
+        <target>Aktualne zdjęcie</target>
+      </trans-unit>
+      <trans-unit id="4d4393392300698e0db7495032e10e3e">
+        <source>Current video</source>
+        <target>Aktualne wideo</target>
+      </trans-unit>
+      <trans-unit id="2e85f3f935459044bcb25497ed63a18b">
+        <source>Delete the slide</source>
+        <target>Usuń slajd</target>
+      </trans-unit>
+      <trans-unit id="7b9c1894a5499a5c80bd0c05dcd16ef6">
+        <source>Delete the slide "%title%"? Its photo and video are deleted too.</source>
+        <target>Usunąć slajd „%title%”? Jego zdjęcie i wideo też zostaną usunięte.</target>
+      </trans-unit>
+      <trans-unit id="b9f5c797ebbf55adccdd8539a65a0241">
+        <source>Disabled</source>
+        <target>Wyłączony</target>
+      </trans-unit>
+      <trans-unit id="98313f623bb6f464b9a154eca0b99bf3">
+        <source>Discard changes</source>
+        <target>Odrzuć zmiany</target>
+      </trans-unit>
+      <trans-unit id="45f4b1172477463a43006ad4b0e0f5c4">
+        <source>Display time</source>
+        <target>Czas pokazywania</target>
+      </trans-unit>
+      <trans-unit id="5b6cf869265c13af8566f192b4ab3d2a">
+        <source>Documentation</source>
+        <target>Dokumentacja</target>
+      </trans-unit>
+      <trans-unit id="f92965e2c8a7afb3c1b9a5c09a263636">
+        <source>Done</source>
+        <target>Gotowe</target>
+      </trans-unit>
+      <trans-unit id="2aa9ce32d6be46f7b0ff39da424d051c">
+        <source>Drag the handle or use the arrow keys on it to change the order. The switch hides a slide at once.</source>
+        <target>Przeciągnij uchwyt albo użyj na nim strzałek, aby zmienić kolejność. Przełącznik ukrywa slajd od razu.</target>
+      </trans-unit>
+      <trans-unit id="6cc2a9c7b47a3e3c3aac98d2a956aefe">
+        <source>Edit slide %number%</source>
+        <target>Edycja slajdu %number%</target>
+      </trans-unit>
+      <trans-unit id="4de6a8d12f68caaee500500c16cf54b6">
+        <source>Edit: %title%</source>
+        <target>Edytuj: %title%</target>
+      </trans-unit>
+      <trans-unit id="ce2c8aed9c2fa0cfbed56cbda4d8bf07">
+        <source>Empty</source>
+        <target>Pusty</target>
+      </trans-unit>
+      <trans-unit id="aaa64ffb7fd7fac45a954fbe05f82a97">
+        <source>Empty languages: %count%</source>
+        <target>Puste języki: %count%</target>
+      </trans-unit>
+      <trans-unit id="00d23a76e43b46dae9ec7aa9dcbebb32">
+        <source>Enabled</source>
+        <target>Włączony</target>
+      </trans-unit>
+      <trans-unit id="662530ba6159b2dcba1f4f38484b64c8">
+        <source>Enter the button address as a full address or a path, e.g. /new-products.</source>
+        <target>Wpisz adres przycisku jako pełny adres albo ścieżkę, np. /nowe-produkty.</target>
+      </trans-unit>
+      <trans-unit id="b5575ccbb46aebc720b22100e45be3f1">
+        <source>Field language</source>
+        <target>Język pola</target>
+      </trans-unit>
+      <trans-unit id="c18403eaa3188813f628bb7c917f03e8">
+        <source>Filled in</source>
+        <target>Wypełniony</target>
+      </trans-unit>
+      <trans-unit id="5999b8900bb8b90cfa1af137d355ff14">
+        <source>Fine</source>
+        <target>W porządku</target>
+      </trans-unit>
+      <trans-unit id="7dd0d9f37d74cead8c829ebaa3c98bba">
+        <source>For some customers only</source>
+        <target>Z ograniczonym odbiorcą</target>
+      </trans-unit>
+      <trans-unit id="6a26f548831e6a8c26bfbbd9f6ec61e0">
+        <source>Help</source>
+        <target>Pomoc</target>
+      </trans-unit>
+      <trans-unit id="a5a4c28cf4b9a3cc169c3677a53a85cd">
+        <source>How long a photo slide lasts.</source>
+        <target>Jak długo trwa slajd ze zdjęciem.</target>
+      </trans-unit>
+      <trans-unit id="a82be0f551b8708bc08eb33cd9ded0cf">
+        <source>Information</source>
+        <target>Informacja</target>
+      </trans-unit>
+      <trans-unit id="47ce62915ed55c7b8da0539e747b84a7">
+        <source>Module state</source>
+        <target>Stan modułu</target>
+      </trans-unit>
+      <trans-unit id="b3309f00b068275eace28571bf71753e">
+        <source>More actions: %title%</source>
+        <target>Więcej działań: %title%</target>
+      </trans-unit>
+      <trans-unit id="bafd7322c6e97d25b6299b5d6fe8920b">
+        <source>No</source>
+        <target>Nie</target>
+      </trans-unit>
+      <trans-unit id="160b8f6c778247b88e95f66ecc32985a">
+        <source>No photo</source>
+        <target>Brak zdjęcia</target>
+      </trans-unit>
+      <trans-unit id="9451456194f4b030f3bd1619ca999261">
+        <source>No slides yet</source>
+        <target>Nie ma jeszcze slajdów</target>
+      </trans-unit>
+      <trans-unit id="6fdd55fe81e98fbc9896dd1558db957e">
+        <source>No video</source>
+        <target>Brak wideo</target>
+      </trans-unit>
+      <trans-unit id="b8eb7e128d798c8b33dbb4a7821dbf87">
+        <source>Not saved. Reload the page and try again.</source>
+        <target>Nie zapisano. Odśwież stronę i spróbuj ponownie.</target>
+      </trans-unit>
+      <trans-unit id="a240fa27925a635b08dc28c9e4f9216d">
+        <source>Order</source>
+        <target>Kolejność</target>
+      </trans-unit>
+      <trans-unit id="dc4c933b27e72fbb2b7c23a8c55288f7">
+        <source>Order of slide %number%: move with the up and down arrow keys</source>
+        <target>Kolejność slajdu %number%: przesuń strzałkami w górę i w dół</target>
+      </trans-unit>
+      <trans-unit id="b75834298ab8e94c41f606fc3d3bed52">
+        <source>Order saved.</source>
+        <target>Kolejność zapisana.</target>
+      </trans-unit>
+      <trans-unit id="808b5069e39b590f25a4fe069cc80224">
+        <source>Photo slide time: a number of seconds between 3 and 30. Nothing was saved.</source>
+        <target>Czas slajdu ze zdjęciem: liczba sekund od 3 do 30. Nic nie zapisano.</target>
+      </trans-unit>
+      <trans-unit id="de3c731be5633838089a07179d301d7b">
+        <source>Play</source>
+        <target>Odtwórz</target>
+      </trans-unit>
+      <trans-unit id="daa6b483e9f6ca081ec7e0b4a352f9e9">
+        <source>Save changes</source>
+        <target>Zapisz zmiany</target>
+      </trans-unit>
+      <trans-unit id="2bcf4d0012d8fec18f5b97a1f307c958">
+        <source>Saved.</source>
+        <target>Zapisano.</target>
+      </trans-unit>
+      <trans-unit id="eedf6b8bfc83284c3294ec4b38188e8a">
+        <source>Saving…</source>
+        <target>Zapisywanie…</target>
+      </trans-unit>
+      <trans-unit id="4c41e0bd957698b58100a5c687d757d9">
+        <source>Select all</source>
+        <target>Zaznacz wszystkie</target>
+      </trans-unit>
+      <trans-unit id="42ffc0d055dd635b2658500500851838">
+        <source>Selected %checked% of %total%</source>
+        <target>Zaznaczono %checked% z %total%</target>
+      </trans-unit>
+      <trans-unit id="6160a53ece50ce6d4f5ef4452549835e">
+        <source>Slide</source>
+        <target>Slajd</target>
+      </trans-unit>
+      <trans-unit id="a4e80b7a6f43793ec5bbc93ab7aea0f9">
+        <source>Slide deleted.</source>
+        <target>Slajd usunięty.</target>
+      </trans-unit>
+      <trans-unit id="b141dee9e51cc58274c7425977974379">
+        <source>Slide list</source>
+        <target>Lista slajdów</target>
+      </trans-unit>
+      <trans-unit id="73fb171123dd76142b213873fef537c9">
+        <source>Slides with a photo or a video and buttons at the top of the home page.</source>
+        <target>Slajdy ze zdjęciem lub wideo i przyciskami na górze strony głównej.</target>
+      </trans-unit>
+      <trans-unit id="a5b66ce131e0d1adb90d0c3b577e93c8">
+        <source>Slides with a video</source>
+        <target>Slajdy z wideo</target>
+      </trans-unit>
+      <trans-unit id="62a7666911a80311442c5a088a69fb0c">
+        <source>Some slides have errors, so nothing was saved. The slide with the error is open.</source>
+        <target>W slajdach są błędy, więc nic nie zapisano. Slajd z błędem jest otwarty.</target>
+      </trans-unit>
+      <trans-unit id="0059e34d13362f10c8d042c8708f430c">
+        <source>The first frame of the video is shown</source>
+        <target>Widać pierwszą klatkę wideo</target>
+      </trans-unit>
+      <trans-unit id="403aa4f5759870b1d21929880ec15077">
+        <source>The list of slides has changed. Reload the page and set the order again.</source>
+        <target>Lista slajdów się zmieniła. Odśwież stronę i ustaw kolejność ponownie.</target>
+      </trans-unit>
+      <trans-unit id="03b3fb6c8c992045ef4cbd1ee5759844">
+        <source>The slide is hidden.</source>
+        <target>Slajd jest ukryty.</target>
+      </trans-unit>
+      <trans-unit id="6bc299acf2f0fc90ebe6027621b9500f">
+        <source>The slide is visible.</source>
+        <target>Slajd jest widoczny.</target>
+      </trans-unit>
+      <trans-unit id="e86a2d822944c3c5c34b6baa249cce25">
+        <source>The slider is not shown</source>
+        <target>Slider się nie pokazuje</target>
+      </trans-unit>
+      <trans-unit id="13867b11615a5b8c6c8add723eb5d19f">
+        <source>The slides belong to the shop selected above.</source>
+        <target>Slajdy należą do sklepu wybranego u góry.</target>
+      </trans-unit>
+      <trans-unit id="a35f79e85341f0ae48f4bb85a92d2f1e">
+        <source>This slide no longer exists. Reload the page.</source>
+        <target>Tego slajdu już nie ma. Odśwież stronę.</target>
+      </trans-unit>
+      <trans-unit id="aec6cbe2b392e5aefd3b3270673688fa">
+        <source>Turn on at least one slide</source>
+        <target>Włącz co najmniej jeden slajd</target>
+      </trans-unit>
+      <trans-unit id="c227ad77f168e7fd3e21583b324eddf4">
+        <source>Unsaved changes</source>
+        <target>Niezapisane zmiany</target>
+      </trans-unit>
+      <trans-unit id="092671d6fbcfa9171424fcc805c6ac4a">
+        <source>Up to date</source>
+        <target>Aktualna wersja</target>
+      </trans-unit>
+      <trans-unit id="0d86333ae2b21542e7f43adba70744af">
+        <source>Updates: not checked</source>
+        <target>Aktualizacje: nie sprawdzono</target>
+      </trans-unit>
+      <trans-unit id="83cb5b4f508d836f2b84b9e856a4f487">
+        <source>Version %version% available</source>
+        <target>Dostępna wersja %version%</target>
+      </trans-unit>
+      <trans-unit id="ec24d78ce33048dc73a2b6b1a0690192">
+        <source>Visible</source>
+        <target>Widoczny</target>
+      </trans-unit>
+      <trans-unit id="6ecf1b423d446378a0bec7f9ad433f9b">
+        <source>Visible slides</source>
+        <target>Widoczne slajdy</target>
+      </trans-unit>
+      <trans-unit id="2577f219bf37b0eff029334bcc0fffb7">
+        <source>Visible: %title%</source>
+        <target>Widoczny: %title%</target>
+      </trans-unit>
+      <trans-unit id="41073c1fefc272f57f951aed60f4357d">
+        <source>Without slides the home page shows no slider. Add the first slide with a photo or a video.</source>
+        <target>Bez slajdów strona główna nie pokazuje slidera. Dodaj pierwszy slajd ze zdjęciem lub wideo.</target>
+      </trans-unit>
+      <trans-unit id="93cba07454f06a4a960172bbd6e2a435">
+        <source>Yes</source>
+        <target>Tak</target>
+      </trans-unit>
+      <trans-unit id="fdba4746e8ed1ba8694393b0be6848c3">
+        <source>of %total%</source>
+        <target>z %total%</target>
+      </trans-unit>
+      <trans-unit id="7ab71785a9154244de209bc7f7e671a5">
+        <source>saved with the changes</source>
+        <target>zapisze się ze zmianami</target>
       </trans-unit>
     </body>
   </file>
