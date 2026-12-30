@@ -30,7 +30,7 @@ class M4p_heroslider extends Module
     {
         $this->name = 'm4p_heroslider';
         $this->tab = 'front_office_features';
-        $this->version = '1.4.0';
+        $this->version = '1.4.1';
         $this->author = 'Modules4Presta';
         $this->need_instance = 0;
         $this->bootstrap = true;
