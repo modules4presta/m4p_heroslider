@@ -62,7 +62,7 @@
         <div class="m4p-hero__progress">
           {foreach from=$m4pHeroSlides item=slide name=dots}
             <button type="button" class="m4p-hero__step" data-go="{$smarty.foreach.dots.index|intval}"
-              aria-label="{l s='Slide %number%: %title%' sprintf=['%number%' => $smarty.foreach.dots.iteration, '%title%' => $slide.title] d='Modules.M4pheroslider.Shop'}"
+              aria-label="{l s='Slide %number%: %title%' sprintf=['%number%' => $smarty.foreach.dots.iteration, '%title%' => $slide.title|htmlspecialchars] d='Modules.M4pheroslider.Shop'}"
               {if $smarty.foreach.dots.first}aria-current="true"{/if}><span><i></i></span></button>
           {/foreach}
         </div>
